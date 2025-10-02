@@ -10,7 +10,7 @@ class ChatRoom extends Model
 
 
     public function messages()
-{
-    return $this->hasMany(Message::class, 'room_id');
-}
+    {
+        return $this->hasMany(Message::class, 'room_id');
+    }
 }

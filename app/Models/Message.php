@@ -8,7 +8,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Message extends Model
 {
-    protected $fillable = ['user_id', 'room_id', 'body', 'read_at'];
+    protected $fillable = ['user_id', 'room_id', 'body', 'read_at','type',
+    'file_path'];
 
 
     public function user()
